@@ -56,14 +56,14 @@ Cada vez que termina una pista, se carga la siguiente de forma aleatoria.
 ## 🧪 Estado del proyecto
 
 🚧 Este proyecto está en desarrollo.  
-Seguimos añadiendo funcionalidades, mejoras visuales y nuevas mecánicas.  
-¡Gracias por tu paciencia y apoyo!
+Sigo añadiendo funcionalidades, mejoras visuales y nuevas mecánicas, así como mejorando el responsive de mi web.  
+¡Gracias!
 
 ---
 
 ## 👥 Créditos
 
-Proyecto desarrollado por [Tu Nombre] como parte del trabajo final.  
+Proyecto desarrollado por [Luis-GonzalesC] como parte del trabajo final.  
 Inspirado en el universo de *JoJo's Bizarre Adventure*.
 
 ---

@@ -55,9 +55,8 @@ Cada vez que termina una pista, se carga la siguiente de forma aleatoria.
 
 ## 🧪 Estado del proyecto
 
-🚧 Este proyecto está en desarrollo.  
-Sigo añadiendo funcionalidades, mejoras visuales y nuevas mecánicas, así como mejorando el responsive de mi web.  
-¡Gracias!
+✅ Este proyecto está **finalizado**.  
+En el futuro, podría incorporar nuevas funcionalidades, mejoras visuales o ajustes en el diseño responsive.  
 
 ---
 
